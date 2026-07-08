@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+dist/
+pkg/
+*.tgz
+DEBUG-*
+.yarn/
+.vscode/
+.DS_Store
+private/
+old-files/
